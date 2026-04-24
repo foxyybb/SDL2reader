@@ -17,8 +17,6 @@ WORKFLOW.txt
 
 # Bring-your-own dictionary inputs
 *.sdc
-55AC.sdc
-546C.sdc
 
 # Common generated outputs
 out_*/
