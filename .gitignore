@@ -20,11 +20,6 @@ WORKFLOW.txt
 
 # Common generated outputs
 out_*/
-out_55AC/
-out_55AC_decoded/
-out_546C/
-out_546C_full/
-out_validate/
 generated/
 exports/
 *.inspect.json
